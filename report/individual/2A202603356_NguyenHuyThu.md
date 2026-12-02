@@ -8,7 +8,7 @@
 | MSSV | 2A202603356 |
 | Lớp | L3L4-track2-H201 |
 | Repo bài nộp | [Repo cá nhân trên GitHub](https://github.com/Teddyy1101/K5-L3L4-Track2-DAY18-NguyenHuyThu-2A202603356-Data-Pipelines) |
-| Commit được nộp | Chờ cập nhật sau khi commit phiên bản nộp |
+| Commit được nộp | [669f9d0838531f7377a88ee17690eb200c6bcb38](https://github.com/Teddyy1101/K5-L3L4-Track2-DAY18-NguyenHuyThu-2A202603356-Data-Pipelines/commit/669f9d0838531f7377a88ee17690eb200c6bcb38) |
 | Môi trường | Windows, PowerShell, Python 3.14.10, pytest 8.4.2 |
 
 ## 2. Tóm tắt cách làm
